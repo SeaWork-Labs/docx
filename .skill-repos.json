@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "创建、读取、编辑、排版、审阅、合并和校验 Word DOCX 文档，并通过渲染检查保证交付质量。"
+}
